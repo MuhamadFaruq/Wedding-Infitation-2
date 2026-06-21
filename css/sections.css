@@ -1,0 +1,74 @@
+/* 1. SPLASH SCREEN */
+#splash-screen {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%; z-index: 10000;
+    background-color: var(--bg-obsidian);
+    display: flex; align-items: center; justify-content: center;
+    transition: all 1.5s cubic-bezier(0.7, 0, 0.3, 1);
+}
+#splash-screen.fade-out { opacity: 0; visibility: hidden; transform: scale(1.1); }
+.splash-overlay { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background-image: url('../assets/placeholder-lux.jpg'); background-size: cover; background-position: center; opacity: 0.3; }
+.splash-content { position: relative; z-index: 2; text-align: center; color: #fff; padding: 20px; }
+.label-lux { text-transform: uppercase; letter-spacing: 8px; font-size: 0.75rem; color: var(--gold-light); margin-bottom: 25px; display: block; }
+.names-lux { font-size: clamp(3rem, 10vw, 5rem); margin-bottom: 15px; background: var(--gold-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 700; font-family: 'Playfair Display', serif; animation: shimmer-gold 4s linear infinite; background-size: 200% auto; }
+
+/* 2. HERO */
+#hero { background: var(--bg-obsidian); color: #fff; padding: 150px 0; position: relative; overflow: hidden; text-align: center; }
+.hero-pattern { position: absolute; top: 0; left: 0; width: 100%; height: 100%; opacity: 0.05; background-image: radial-gradient(var(--gold-solid) 1px, transparent 1px); background-size: 40px 40px; animation: float 15s ease-in-out infinite; }
+
+/* 3. SAVE THE DATE */
+.main-img-container { width: 100%; height: 90vh; position: relative; overflow: hidden; }
+.main-img-container::after { content: ''; position: absolute; bottom: 0; left: 0; width: 100%; height: 30%; background: linear-gradient(transparent, var(--bg-cream)); }
+.std-card { margin-top: -120px; position: relative; z-index: 5; background: #fff; max-width: 850px; margin-left: auto; margin-right: auto; padding: 100px 50px; box-shadow: var(--shadow-premium); border: 1px solid var(--border-gold); text-align: center; }
+
+/* 4. CAROUSEL */
+.carousel-lux { padding: 100px 0; background: #fff; }
+.track-lux { display: flex; transition: 0.8s cubic-bezier(0.45, 0.05, 0.55, 0.95); }
+.slide-lux { min-width: 33.333%; padding: 15px; }
+.img-lux-frame { width: 100%; aspect-ratio: 3/4; overflow: hidden; border: 1px solid var(--border-gold); position: relative; }
+@media (max-width: 768px) { .slide-lux { min-width: 85%; } }
+
+/* 6. PROFIL MEMPELAI */
+.couple-wrapper { display: flex; align-items: center; justify-content: center; gap: 80px; margin-top: 80px; }
+.mempelai-lux { flex: 1; max-width: 380px; text-align: center; }
+.mempelai-frame { width: 100%; aspect-ratio: 3/4; border: 1px solid var(--gold-solid); padding: 15px; background: #fff; position: relative; transition: 0.5s; }
+.mempelai-frame:hover { transform: translateY(-10px); }
+.mempelai-frame::before { content: ''; position: absolute; top: -10px; right: -10px; width: 60px; height: 60px; border-top: 2px solid var(--gold-solid); border-right: 2px solid var(--gold-solid); }
+.mempelai-frame::after { content: ''; position: absolute; bottom: -10px; left: -10px; width: 60px; height: 60px; border-bottom: 2px solid var(--gold-solid); border-left: 2px solid var(--gold-solid); }
+.name-lux { font-size: 2.8rem; margin-top: 35px; font-weight: 700; letter-spacing: 1px; font-family: 'Playfair Display', serif; }
+
+/* 7. TIMER */
+.timer-lux { display: flex; justify-content: center; gap: 40px; margin-top: 60px; }
+.timer-circle { width: 130px; height: 130px; border: 1px solid var(--border-gold); display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; background: rgba(255,255,255,0.03); }
+.timer-circle::before { content: ''; position: absolute; top: 8px; left: 8px; right: 8px; bottom: 8px; border: 1px solid rgba(201,168,76,0.15); }
+.val-lux { font-size: 3rem; font-weight: 600; color: var(--gold-light); line-height: 1; font-family: 'Playfair Display', serif; }
+.lab-lux { font-size: 0.75rem; letter-spacing: 4px; text-transform: uppercase; margin-top: 8px; color: #fff; }
+
+/* 8. EVENT CARD */
+.card-lux { background: #fff; padding: 80px 50px; border: 1px solid var(--border-gold); position: relative; transition: 0.6s cubic-bezier(0.165, 0.84, 0.44, 1); text-align: center; }
+.card-lux:hover { transform: translateY(-15px); box-shadow: var(--shadow-premium); }
+.card-lux::before { content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 4px; background: var(--gold-gradient); }
+
+/* 10. GIFT */
+.gift-card-lux {
+    max-width: 480px; margin: 50px auto; background: linear-gradient(135deg, #111 0%, #222 100%); border-radius: 24px; padding: 50px; color: #fff; text-align: left;
+    position: relative; box-shadow: 0 40px 80px rgba(0,0,0,0.4); overflow: hidden; border: 1px solid rgba(255,255,255,0.05);
+}
+.shimmer { position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.08), transparent); animation: shimmer 4s infinite; }
+@keyframes shimmer { 0% { transform: translateX(-100%); } 100% { transform: translateX(100%); } }
+
+/* FORM LUX */
+.input-lux { width: 100%; padding: 20px; border: none; border-bottom: 1px solid #ddd; background: transparent; font-family: inherit; font-size: 1.1rem; transition: 0.4s; }
+.input-lux:focus { outline: none; border-bottom-color: var(--gold-solid); background: rgba(201,168,76,0.02); }
+
+/* MUSIC */
+#music-lux { position: fixed; bottom: 40px; right: 40px; width: 65px; height: 65px; background: #fff; border: 1px solid var(--gold-solid); border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 1000; box-shadow: 0 15px 35px rgba(0,0,0,0.15); display: none; }
+.music-spin { animation: spin 10s linear infinite; }
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+@media (max-width: 768px) {
+    .couple-wrapper { flex-direction: column; gap: 70px; }
+    .timer-lux { gap: 15px; }
+    .timer-circle { width: 85px; height: 85px; }
+    .val-lux { font-size: 1.8rem; }
+    .card-lux { padding: 60px 30px; }
+}

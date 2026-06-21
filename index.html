@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Exclusive Digital Invitation</title>
+    
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=Pinyon+Script&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- STYLES -->
+    <link rel="stylesheet" href="css/variables.css">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/sections.css">
+</head>
+<body style="overflow: hidden;">
+
+    <svg style="display: none;">
+        <symbol id="icon-lux" viewBox="0 0 100 100">
+            <path d="M50 0 L65 35 L100 50 L65 65 L50 100 L35 65 L0 50 L35 35 Z" fill="currentColor"/>
+            <path d="M50 20 L58 42 L80 50 L58 58 L50 80 L42 58 L20 50 L42 42 Z" fill="rgba(255,255,255,0.3)"/>
+        </symbol>
+    </svg>
+
+    <audio id="bg-audio" loop>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="music-lux">
+        <div class="music-spin" id="music-icon-lux">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="var(--gold-solid)"><path d="M12 3v10.55c-.59-.34-1.27-.55-2-.55-2.21 0-4 1.79-4 4s1.79 4 4 4 4-1.79 4-4V7h4V3h-6z"/></svg>
+        </div>
+    </div>
+
+    <!-- 1. SPLASH SCREEN -->
+    <div id="splash-screen">
+        <div class="splash-overlay"></div>
+        <div class="splash-content">
+            <span class="label-lux">The Wedding of</span>
+            <h1 class="names-lux text-shimmer">Arif & Shinta</h1>
+            <p style="letter-spacing: 6px; font-size: 1.1rem; margin-bottom: 50px; opacity: 0.9;">12 . 12 . 2026</p>
+            
+            <div style="border-top: 1px solid var(--gold-solid); width: 80px; margin: 0 auto 50px;"></div>
+            
+            <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 4px; opacity: 0.7; margin-bottom: 15px;">Exclusive Invitation For:</p>
+            <h2 id="guest-name-lux" style="font-size: 2.2rem; font-family: 'Playfair Display', serif; margin-bottom: 50px; font-weight: 500;">Tamu Undangan</h2>
+            
+            <button class="btn-premium float-anim" onclick="enterInvite()">Buka Undangan</button>
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <main id="main-lux">
+        
+        <!-- 2. HERO -->
+        <section id="hero">
+            <div class="hero-pattern"></div>
+            <div class="container" style="position: relative; z-index: 2;">
+                <svg class="ornament-v pulse-anim" style="width: 100px; color: var(--gold-solid);"><use href="#icon-lux"/></svg>
+                <span class="label-lux" style="color: rgba(255,255,255,0.8); margin-bottom: 30px;">The Wedding of</span>
+                <h1 class="names-lux text-shimmer" style="font-size: clamp(4.5rem, 18vw, 8rem); line-height: 1;">Arif & Shinta</h1>
+                <p class="font-script float-anim" style="font-size: 3.5rem; color: var(--gold-light); margin-top: 10px;">#ArifShintaMoment</p>
+                <div style="margin-top: 60px; display: flex; align-items: center; justify-content: center; gap: 20px;">
+                    <div style="width: 50px; height: 1px; background: var(--gold-solid);"></div>
+                    <svg width="20" height="20" color="var(--gold-solid)" class="pulse-anim"><use href="#icon-lux"/></svg>
+                    <div style="width: 50px; height: 1px; background: var(--gold-solid);"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SAVE THE DATE -->
+        <section id="std">
+            <div class="main-img-container">
+                <div class="placeholder-img" style="height: 100%; background: #111; color: #444;">EXQUISITE MAIN PHOTOGRAPHY</div>
+            </div>
+            <div class="container reveal">
+                <div class="std-card">
+                    <svg class="ornament-v pulse-anim" style="width: 60px; margin-bottom: 40px;"><use href="#icon-lux"/></svg>
+                    <h2 class="font-serif text-shimmer" style="font-size: 4rem; margin-bottom: 25px;">Save the Date</h2>
+                    <p style="letter-spacing: 5px; font-weight: 600; margin-bottom: 40px; font-size: 1.2rem; color: var(--gold-solid);">SABTU, 12 DESEMBER 2026</p>
+                    <a href="#" id="cal-lux" target="_blank" class="btn-outline">Add to Calendar</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. CAROUSEL -->
+        <section class="carousel-lux">
+            <div class="container">
+                <div style="overflow: hidden;">
+                    <div class="track-lux" id="track-lux">
+                        <div class="slide-lux"><div class="img-lux-frame"><div class="placeholder-img">Gallery 1</div></div></div>
+                        <div class="slide-lux"><div class="img-lux-frame"><div class="placeholder-img">Gallery 2</div></div></div>
+                        <div class="slide-lux"><div class="img-lux-frame"><div class="placeholder-img">Gallery 3</div></div></div>
+                        <div class="slide-lux"><div class="img-lux-frame"><div class="placeholder-img">Gallery 4</div></div></div>
+                        <div class="slide-lux"><div class="img-lux-frame"><div class="placeholder-img">Gallery 5</div></div></div>
+                        <div class="slide-lux"><div class="img-lux-frame"><div class="placeholder-img">Gallery 6</div></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. AYAT -->
+        <section id="ayat" class="section-padding container reveal">
+            <svg class="ornament-v pulse-anim" style="color: var(--gold-solid);"><use href="#icon-lux"/></svg>
+            <h2 class="font-script text-shimmer" style="font-size: 5rem; color: var(--gold-solid); margin-bottom: 30px;">Sacred Union</h2>
+            <p class="font-serif italic" style="font-size: 1.5rem; max-width: 900px; margin: 0 auto 40px; line-height: 2.2; color: #333;">
+                "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan sayang. Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir."
+            </p>
+            <p style="font-weight: 700; letter-spacing: 6px; color: var(--gold-solid); font-size: 1.1rem;">- AR RUM 21 -</p>
+        </section>
+
+        <!-- 6. PROFIL -->
+        <section id="profil" class="section-padding" style="background: #fff; border-top: 1px solid var(--border-gold); border-bottom: 1px solid var(--border-gold);">
+            <div class="container">
+                <span class="label-lux">Meet the Couple</span>
+                <div class="couple-wrapper">
+                    <div class="mempelai-lux reveal">
+                        <div class="mempelai-frame float-anim">
+                            <div class="placeholder-img">GROOM</div>
+                        </div>
+                        <h3 class="name-lux">Arif Kurniawan</h3>
+                        <p style="font-size: 1rem; color: var(--text-muted); margin-top: 15px; font-weight: 300;">Putra dari Bapak Bambang & Ibu Siti</p>
+                        <div style="margin-top: 30px;"><a href="#" class="btn-outline" style="padding: 12px 25px; font-size: 0.75rem;">Instagram</a></div>
+                    </div>
+
+                    <div class="font-script reveal pulse-anim" style="font-size: 8rem; color: var(--gold-solid); opacity: 0.5;">&</div>
+
+                    <div class="mempelai-lux reveal">
+                        <div class="mempelai-frame float-anim">
+                            <div class="placeholder-img">BRIDE</div>
+                        </div>
+                        <h3 class="name-lux">Shinta Amelia</h3>
+                        <p style="font-size: 1rem; color: var(--text-muted); margin-top: 15px; font-weight: 300;">Putri dari Bapak Hartono & Ibu Endang</p>
+                        <div style="margin-top: 30px;"><a href="#" class="btn-outline" style="padding: 12px 25px; font-size: 0.75rem;">Instagram</a></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. COUNTDOWN -->
+        <section id="timer-sec" class="section-padding reveal" style="background: var(--bg-obsidian); color: #fff;">
+            <div class="container">
+                <svg class="ornament-v pulse-anim" style="color: var(--gold-solid); width: 60px;"><use href="#icon-lux"/></svg>
+                <span class="label-lux">The Countdown</span>
+                <h2 class="font-serif text-shimmer" style="font-size: 3.5rem; margin-bottom: 60px; font-weight: 300;">Moments Until Forever</h2>
+                <div class="timer-lux">
+                    <div class="timer-circle"><span class="val-lux" id="d-lux">00</span><span class="lab-lux">Days</span></div>
+                    <div class="timer-circle"><span class="val-lux" id="h-lux">00</span><span class="lab-lux">Hours</span></div>
+                    <div class="timer-circle"><span class="val-lux" id="m-lux">00</span><span class="lab-lux">Mins</span></div>
+                    <div class="timer-circle"><span class="val-lux" id="s-lux">00</span><span class="lab-lux">Secs</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. DETAILS -->
+        <section id="details" class="section-padding container">
+            <h2 class="font-serif text-shimmer" style="font-size: 4rem; margin-bottom: 70px;">Wedding Events</h2>
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 60px;">
+                <div class="card-lux reveal float-anim">
+                    <svg class="ornament-v pulse-anim" style="width: 50px; color: var(--gold-solid);"><use href="#icon-lux"/></svg>
+                    <h3 class="font-serif" style="font-size: 2.8rem; margin-bottom: 30px;">Akad Nikah</h3>
+                    <div style="height: 1px; width: 60px; background: var(--gold-solid); margin: 0 auto 30px;"></div>
+                    <p style="font-weight: 700; letter-spacing: 3px; font-size: 1.1rem; color: var(--gold-solid);">SABTU, 12 DES 2026</p>
+                    <p style="letter-spacing: 2px; margin: 10px 0 30px;">08:00 - 10:00 WIB</p>
+                    <p style="margin-bottom: 40px; color: var(--text-muted); font-size: 1rem; line-height: 1.8;">Masjid Agung Yogyakarta<br>Jl. Alun-Alun Utara No. 1, Yogyakarta</p>
+                    <a href="#" class="btn-premium" style="font-size: 0.75rem;">View Location</a>
+                </div>
+                <div class="card-lux reveal float-anim" style="animation-delay: 1s;">
+                    <svg class="ornament-v pulse-anim" style="width: 50px; color: var(--gold-solid);"><use href="#icon-lux"/></svg>
+                    <h3 class="font-serif" style="font-size: 2.8rem; margin-bottom: 30px;">The Reception</h3>
+                    <div style="height: 1px; width: 60px; background: var(--gold-solid); margin: 0 auto 30px;"></div>
+                    <p style="font-weight: 700; letter-spacing: 3px; font-size: 1.1rem; color: var(--gold-solid);">SABTU, 12 DES 2026</p>
+                    <p style="letter-spacing: 2px; margin: 10px 0 30px;">11:00 - 14:00 WIB</p>
+                    <p style="margin-bottom: 40px; color: var(--text-muted); font-size: 1rem; line-height: 1.8;">Grand Ballroom Hyatt Regency<br>Jl. Palagan Tentara Pelajar, Yogyakarta</p>
+                    <a href="#" class="btn-premium" style="font-size: 0.75rem;">View Location</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 10. GIFT -->
+        <section id="gift" class="section-padding reveal" style="background: #fff; border-top: 1px solid var(--border-gold);">
+            <div class="container">
+                <svg class="ornament-v pulse-anim" style="color: var(--gold-solid);"><use href="#icon-lux"/></svg>
+                <h2 class="font-serif text-shimmer" style="font-size: 4rem; margin-bottom: 30px;">Digital Gift</h2>
+                <p style="max-width: 650px; margin: 0 auto 50px; color: var(--text-muted); font-size: 1.1rem;">Doa restu Anda adalah karunia terindah bagi kami. Namun jika Anda bermaksud memberikan tanda kasih, Anda dapat menyalurkannya melalui:</p>
+                
+                <div class="gift-card-lux float-anim">
+                    <div class="shimmer"></div>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 40px;">
+                        <span style="font-weight: 700; font-size: 1.4rem; letter-spacing: 2px;">BCA BANK</span>
+                        <svg width="40" height="40" color="var(--gold-light)" class="pulse-anim"><use href="#icon-lux"/></svg>
+                    </div>
+                    <p id="acc-lux" style="font-size: 2.2rem; letter-spacing: 6px; margin-bottom: 30px; font-weight: 700; font-family: monospace;">123 4567 890</p>
+                    <div style="display: flex; justify-content: space-between; align-items: flex-end;">
+                        <div>
+                            <p style="font-size: 0.7rem; text-transform: uppercase; letter-spacing: 2px; opacity: 0.6; margin-bottom: 5px;">Account Holder</p>
+                            <p style="text-transform: uppercase; letter-spacing: 3px; font-weight: 500;">ARIF KURNIAWAN</p>
+                        </div>
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Visa_Inc._logo.svg" height="20" style="opacity: 0.5; filter: grayscale(1) brightness(2);">
+                    </div>
+                </div>
+                <button class="btn-premium pulse-anim" onclick="copyLux()">Copy Account Number</button>
+            </div>
+        </section>
+
+        <!-- 11. RSVP -->
+        <section id="rsvp" class="section-padding reveal">
+            <div class="container">
+                <div class="card-lux" style="max-width: 750px; margin: 0 auto; text-align: left; padding: 100px 60px;">
+                    <h2 class="font-serif text-shimmer" style="font-size: 3.5rem; text-align: center; margin-bottom: 50px;">Reservation</h2>
+                    <form id="form-lux">
+                        <div style="margin-bottom: 40px;">
+                            <label style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold-solid); font-weight: 600;">Full Name</label>
+                            <input type="text" class="input-lux" placeholder="Enter your name" required>
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 40px; margin-bottom: 50px;">
+                            <div>
+                                <label style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold-solid); font-weight: 600;">Number of Guests</label>
+                                <select class="input-lux">
+                                    <option value="1">1 Person</option>
+                                    <option value="2">2 Persons</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 2px; color: var(--gold-solid); font-weight: 600;">Attendance</label>
+                                <div style="display: flex; gap: 30px; margin-top: 15px;">
+                                    <label style="cursor: pointer; display: flex; align-items: center; gap: 10px;"><input type="radio" name="att" checked> Attend</label>
+                                    <label style="cursor: pointer; display: flex; align-items: center; gap: 10px;"><input type="radio" name="att"> Decline</label>
+                                </div>
+                            </div>
+                        </div>
+                        <button type="submit" class="btn-premium float-anim" style="width: 100%; padding: 22px;">Send Confirmation</button>
+                    </form>
+                    <div id="succ-lux" style="display: none; text-align: center; padding: 40px 0;">
+                        <svg class="ornament-v pulse-anim" style="width: 50px; color: var(--gold-solid);"><use href="#icon-lux"/></svg>
+                        <h3 class="font-serif text-shimmer" style="font-size: 3rem; color: var(--gold-solid); margin-bottom: 20px;">RSVP Received</h3>
+                        <p style="font-size: 1.1rem; color: var(--text-muted);">Thank you for your response. We look forward to celebrating with you.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 13. CLOSING -->
+        <section id="closing" style="background: var(--bg-obsidian); color: #fff; text-align: center; padding: 180px 0;">
+            <div class="container reveal">
+                <svg class="ornament-v pulse-anim" style="width: 80px; color: var(--gold-solid); margin-bottom: 50px;"><use href="#icon-lux"/></svg>
+                <p style="max-width: 800px; margin: 0 auto 60px; line-height: 2.4; font-size: 1.25rem; opacity: 0.9; font-family: 'Playfair Display', serif; font-style: italic;">
+                    "Merupakan suatu kehormatan dan kebahagiaan bagi kami, apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu di hari istimewa kami."
+                </p>
+                <div style="width: 100px; height: 1px; background: var(--gold-solid); margin: 0 auto 40px;"></div>
+                <span class="label-lux">Sincerely,</span>
+                <h2 class="font-script text-shimmer float-anim" style="font-size: 7rem; color: var(--gold-solid); margin-top: 20px; line-height: 1;">Arif & Shinta</h2>
+            </div>
+        </section>
+
+    </main>
+
+    <div id="toast-lux">ACCOUNT COPIED</div>
+
+    <!-- SCRIPTS -->
+    <script src="js/modules/config.js"></script>
+    <script src="js/modules/timer.js"></script>
+    <script src="js/modules/ui.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
